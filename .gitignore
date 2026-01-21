@@ -1,0 +1,9 @@
+wp-content/ai1wm-backups/
+wp-content/uploads/
+wp-content/cache/
+wp-content/wpo-cache/
+wp-content/languages/
+wp-config.php
+.htaccess
+.idea
+.DS_Store

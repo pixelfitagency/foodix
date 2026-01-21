@@ -1,0 +1,37 @@
+(function($){
+    'use strict';
+
+    if (!String.prototype.getDecimals) {
+        String.prototype.getDecimals = function() {
+            var num = this,
+                match = ('' + num).match(/(?:\.(\d+))?(?:[eE]([+-]?\d+))?$/);
+            if (!match) return 0;
+            return Math.max(0, (match[1] ? match[1].length : 0) - (match[2] ? +match[2] : 0));
+        }
+    }
+
+    // Quantity "plus" and "minus" buttons
+    $(document.body).on('click', '.quantity-up, .quantity-down', function() {
+        var $qty = $(this).closest('.quantity').find('.qty'),
+            currentVal = parseFloat($qty.val()),
+            max = parseFloat($qty.attr('max')),
+            min = parseFloat($qty.attr('min')),
+            step = $qty.attr('step');
+
+        if (!currentVal || currentVal === '' || currentVal === 'NaN') currentVal = 0;
+        if (max === '' || max === 'NaN') max = '';
+        if (min === '' || min === 'NaN') min = 0;
+        if (step === 'any' || step === '' || step === undefined || parseFloat(step) === 'NaN') step = 1;
+
+        if ($(this).is('.quantity-up')) {
+            if (max && (currentVal >= max)) $qty.val(max);
+            else $qty.val((currentVal + parseFloat(step)).toFixed(step.getDecimals()));
+        } else {
+            if (min && (currentVal <= min)) $qty.val(min);
+            else if (currentVal > 0) $qty.val((currentVal - parseFloat(step)).toFixed(step.getDecimals()));
+        }
+
+        $qty.trigger('change');
+    });
+
+})(jQuery);

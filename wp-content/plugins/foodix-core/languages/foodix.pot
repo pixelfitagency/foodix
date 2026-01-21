@@ -1,0 +1,1949 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Foodix\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-23 11:43+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.0; wp-6.9; php-8.2.28\n"
+"X-Domain: foodix"
+
+#: inc/template-helper.php:177 inc/template-helper.php:178
+#: inc/template-helper.php:179 inc/template-helper.php:180
+#: inc/template-helper.php:181 inc/template-helper.php:182
+#: inc/template-helper.php:215 inc/template-helper.php:216
+#: inc/template-helper.php:217 inc/template-helper.php:218
+#: inc/template-helper.php:219 template-parts/header/header-3.php:25
+#: template-parts/header/header-4.php:25 template-parts/header/header-2.php:25
+#: template-parts/header/header-1.php:25
+msgid "#"
+msgstr ""
+
+#. 1: credit card type 2: last 4 digits
+#: woocommerce/myaccount/payment-methods.php:49
+#, php-format
+msgid "%1$s ending in %2$s"
+msgstr ""
+
+#. 1: formatted order total 2: total order items
+#: woocommerce/myaccount/my-orders.php:75 woocommerce/myaccount/orders.php:69
+#, php-format
+msgid "%1$s for %2$s item"
+msgid_plural "%1$s for %2$s items"
+msgstr[0] ""
+msgstr[1] ""
+
+#. %1$s Action name, %2$s Order number.
+#: woocommerce/myaccount/orders.php:81
+#, php-format
+msgid "%1$s order number %2$s"
+msgstr ""
+
+#. 1: reviews count 2: product name
+#: woocommerce/single-product-reviews.php:34
+#, php-format
+msgid "%1$s review for %2$s"
+msgid_plural "%1$s reviews for %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/single-product/rating.php:38
+#, php-format
+msgid "%s customer review"
+msgid_plural "%s customer reviews"
+msgstr[0] ""
+msgstr[1] ""
+
+#. %s: Quantity.
+#: woocommerce/global/quantity-input.php:24
+#, php-format
+msgid "%s quantity"
+msgstr ""
+
+#. %s location.
+#: woocommerce/cart/cart-totals.php:72
+#, php-format
+msgid "(estimated for %s)"
+msgstr ""
+
+#: inc/kirki-customizer.php:736
+msgid "1"
+msgstr ""
+
+#: inc/kirki-customizer.php:737
+msgid "2"
+msgstr ""
+
+#: inc/woocommerce/px-woocommerce.php:179
+msgid "2-day Delivery - Speedy and reliable parcel delivery!"
+msgstr ""
+
+#: inc/kirki-customizer.php:738
+msgid "3"
+msgstr ""
+
+#: inc/kirki-customizer.php:739
+msgid "4"
+msgstr ""
+
+#: inc/kirki-customizer.php:946
+msgid "404 Page"
+msgstr ""
+
+#: inc/kirki-customizer.php:947
+msgid "404 Page Settings."
+msgstr ""
+
+#: inc/template-helper.php:373
+msgid "<i class=\"far fa-arrow-left\"></i>"
+msgstr ""
+
+#: inc/template-helper.php:374
+msgid "<i class=\"far fa-arrow-right\"></i>"
+msgstr ""
+
+#: inc/template-functions.php:173
+msgid "A collection of full page layouts."
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:98
+msgid "A link to set a new password will be sent to your email address."
+msgstr ""
+
+#: woocommerce/myaccount/lost-password-confirmation.php:25
+msgid ""
+"A password reset email has been sent to the email address on file for your "
+"account, but may take several minutes to show up in your inbox. Please wait "
+"at least 10 minutes before attempting another reset."
+msgstr ""
+
+#: woocommerce/myaccount/my-address.php:67
+#, php-format
+msgid "Add %s"
+msgstr ""
+
+#. %s is product title
+#: woocommerce/single-product-reviews.php:75
+msgid "Add a review"
+msgstr ""
+
+#: woocommerce/myaccount/payment-methods.php:77
+#: woocommerce/myaccount/form-add-payment-method.php:54
+#: woocommerce/myaccount/form-add-payment-method.php:54
+msgid "Add payment method"
+msgstr ""
+
+#: inc/woocommerce/px-woocommerce.php:475
+msgid "Add to Cart"
+msgstr ""
+
+#: woocommerce/checkout/form-shipping.php:57
+#: woocommerce/single-product/tabs/additional-information.php:22
+msgid "Additional information"
+msgstr ""
+
+#: inc/add_plugin.php:147
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: woocommerce/cart/cart.php:183 woocommerce/checkout/form-coupon.php:47
+#: woocommerce/checkout/form-coupon.php:47
+msgid "Apply coupon"
+msgstr ""
+
+#: inc/tp-metabox.php:210
+msgid "Audio"
+msgstr ""
+
+#: woocommerce/cart/cart.php:127
+msgid "Available on backorder"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:94
+msgid "Average"
+msgstr ""
+
+#: woocommerce/single-product/product-image.php:51
+msgid "Awaiting product image"
+msgstr ""
+
+#: inc/template-helper.php:124
+msgid "Bangla"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:75
+#, php-format
+msgid "Be the first to review &ldquo;%s&rdquo;"
+msgstr ""
+
+#: inc/add_plugin.php:137
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/add_plugin.php:127
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/add_plugin.php:132
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/checkout/form-billing.php:24
+msgid "Billing &amp; Shipping"
+msgstr ""
+
+#: woocommerce/myaccount/my-address.php:26
+#: woocommerce/myaccount/my-address.php:35
+#: woocommerce/myaccount/form-edit-address.php:20
+msgid "Billing address"
+msgstr ""
+
+#: woocommerce/checkout/form-billing.php:28
+msgid "Billing details"
+msgstr ""
+
+#: inc/template-functions.php:172
+msgctxt "Block pattern category"
+msgid "Pages"
+msgstr ""
+
+#: inc/common/foodix-breadcrumb.php:20 inc/common/foodix-breadcrumb.php:24
+msgid "Blog"
+msgstr ""
+
+#: inc/kirki-customizer.php:885
+msgid "Blog Author Meta On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:863
+msgid "Blog BTN On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:918
+msgid "Blog Button Text"
+msgstr ""
+
+#: inc/kirki-customizer.php:874
+msgid "Blog Category Meta On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:906
+msgid "Blog Comments Meta On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:895
+msgid "Blog Date Meta On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:853
+msgid "Blog Section"
+msgstr ""
+
+#: inc/kirki-customizer.php:854
+msgid "Blog Section Settings."
+msgstr ""
+
+#: inc/common/foodix-widgets.php:14
+msgid "Blog Sidebar"
+msgstr ""
+
+#: inc/kirki-customizer.php:1037
+msgid "Body Text Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:476
+msgid "Body Typography Control."
+msgstr ""
+
+#: template-parts/header/header-3.php:72 template-parts/header/header-3.php:81
+#: template-parts/header/header-4.php:71 template-parts/header/header-4.php:80
+#: template-parts/header/header-2.php:71 template-parts/header/header-2.php:80
+#: template-parts/header/header-1.php:73 template-parts/header/header-1.php:82
+msgid "Brand Logo"
+msgstr ""
+
+#: inc/kirki-customizer.php:426
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/woocommerce/px-woocommerce.php:570
+msgctxt "breadcrumb"
+msgid "Home"
+msgstr ""
+
+#: inc/tp-metabox.php:34
+msgid "Breadcrumb Background"
+msgstr ""
+
+#: inc/kirki-customizer.php:447
+msgid "Breadcrumb BG Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:437
+msgid "Breadcrumb Image"
+msgstr ""
+
+#: inc/kirki-customizer.php:438
+msgid "Breadcrumb Image add/remove"
+msgstr ""
+
+#: inc/add_plugin.php:76
+msgid "Breadcrumb NavXT"
+msgstr ""
+
+#: inc/kirki-customizer.php:427
+msgid "Breadcrumb Settings."
+msgstr ""
+
+#: woocommerce/myaccount/downloads.php:42 woocommerce/myaccount/orders.php:121
+msgid "Browse products"
+msgstr ""
+
+#: inc/kirki-customizer.php:215
+msgid "Button Text"
+msgstr ""
+
+#: inc/kirki-customizer.php:232
+msgid "Button URL"
+msgstr ""
+
+#: inc/woocommerce/px-woocommerce.php:479
+msgid "Buy Now"
+msgstr ""
+
+#. %1$s: Product name. %2$s: Product price
+#: woocommerce/single-product/add-to-cart/grouped.php:79
+#, php-format
+msgid "Buy one of %1$s for %2$s"
+msgstr ""
+
+#. %1$s: Product name. %2$s: Sale price. %3$s: Regular price
+#: woocommerce/single-product/add-to-cart/grouped.php:71
+#, php-format
+msgid "Buy one of %1$s on sale for %2$s, original price was %3$s"
+msgstr ""
+
+#: woocommerce/cart/shipping-calculator.php:24
+msgid "Calculate shipping"
+msgstr ""
+
+#: woocommerce/cart/cart-totals.php:25
+msgid "Cart totals"
+msgstr ""
+
+#: woocommerce/single-product/meta.php:36
+msgid "Category:  "
+msgid_plural "Categories:  "
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/cart/cart-shipping.php:51
+msgid "Change address"
+msgstr ""
+
+#: inc/template-functions.php:140
+msgid "Checkmark"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:32
+msgid "Checkout"
+msgstr ""
+
+#: inc/kirki-customizer.php:62 inc/kirki-customizer.php:715
+#: inc/kirki-customizer.php:734 inc/kirki-customizer.php:977
+msgid "Choose an option"
+msgstr ""
+
+#: inc/kirki-customizer.php:78
+msgid "Chose Header Style"
+msgstr ""
+
+#: woocommerce/cart/shipping-calculator.php:79
+msgid "City:"
+msgstr ""
+
+#: woocommerce/single-product/add-to-cart/variable.php:55
+msgid "Clear"
+msgstr ""
+
+#: woocommerce/single-product/add-to-cart/variable.php:55
+msgid "Clear options"
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:35
+msgid "Click here to enter your code"
+msgstr ""
+
+#: woocommerce/checkout/form-login.php:32
+msgid "Click here to login"
+msgstr ""
+
+#: woocommerce/single-product/photoswipe.php:37
+msgid "Close (Esc)"
+msgstr ""
+
+#: comments.php:13
+msgid "Comment"
+msgid_plural "Comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/myaccount/form-edit-account.php:75
+msgid "Confirm new password"
+msgstr ""
+
+#: inc/add_plugin.php:51
+msgid "Contact Form 7"
+msgstr ""
+
+#: woocommerce/cart/shipping-calculator.php:30
+msgid "Country / region"
+msgstr ""
+
+#: woocommerce/cart/cart.php:183 woocommerce/checkout/form-coupon.php:43
+msgid "Coupon code"
+msgstr ""
+
+#: woocommerce/cart/cart.php:183 woocommerce/checkout/form-coupon.php:42
+msgid "Coupon:"
+msgstr ""
+
+#: inc/common/foodix-breadcrumb.php:39
+msgid "Course Details"
+msgstr ""
+
+#: woocommerce/checkout/form-billing.php:53
+msgid "Create an account?"
+msgstr ""
+
+#: woocommerce/myaccount/form-edit-account.php:67
+msgid "Current password (leave blank to leave unchanged)"
+msgstr ""
+
+#: inc/tp-metabox.php:72 inc/tp-metabox.php:124
+msgid "Custom"
+msgstr ""
+
+#: inc/woocommerce/px-woocommerce.php:209
+msgid "customer "
+msgstr ""
+
+#: woocommerce/myaccount/my-orders.php:15
+msgid "Date"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:54
+#: woocommerce/checkout/order-receipt.php:29
+msgid "Date:"
+msgstr ""
+
+#: inc/tp-metabox.php:71 inc/tp-metabox.php:123
+msgid "Default"
+msgstr ""
+
+#: woocommerce/single-product/tabs/description.php:22
+msgid "Description"
+msgstr ""
+
+#: inc/kirki-customizer.php:37 inc/kirki-customizer.php:108
+#: inc/kirki-customizer.php:129 inc/kirki-customizer.php:145
+#: inc/kirki-customizer.php:160 inc/kirki-customizer.php:180
+#: inc/kirki-customizer.php:200 inc/kirki-customizer.php:275
+#: inc/kirki-customizer.php:693
+msgid "Disable"
+msgstr ""
+
+#: template-parts/blog/blog-btn.php:11
+msgid "Discover More"
+msgstr ""
+
+#: inc/add_plugin.php:148
+msgid "Dismiss this notice"
+msgstr ""
+
+#: woocommerce/myaccount/form-edit-account.php:44
+msgid "Display name"
+msgstr ""
+
+#. %s: Address title
+#: woocommerce/myaccount/my-address.php:67
+#, php-format
+msgid "Edit %s"
+msgstr ""
+
+#: inc/tp-metabox.php:73 inc/tp-metabox.php:125
+msgid "Elementor"
+msgstr ""
+
+#: inc/kirki-customizer.php:713
+msgid "Elementor Footer Template"
+msgstr ""
+
+#: inc/kirki-customizer.php:60
+msgid "Elementor Header Template"
+msgstr ""
+
+#: inc/add_plugin.php:30
+msgid "Elementor Page Builder"
+msgstr ""
+
+#: inc/kirki-customizer.php:975
+msgid "Elementor Page Template"
+msgstr ""
+
+#: comments.php:49 woocommerce/single-product-reviews.php:115
+msgid "Email"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:85
+#: woocommerce/myaccount/form-edit-account.php:50
+#: woocommerce/checkout/form-verify-email.php:44
+msgid "Email address"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:60
+msgid "Email:"
+msgstr ""
+
+#: inc/kirki-customizer.php:36 inc/kirki-customizer.php:107
+#: inc/kirki-customizer.php:128 inc/kirki-customizer.php:144
+#: inc/kirki-customizer.php:159 inc/kirki-customizer.php:179
+#: inc/kirki-customizer.php:199 inc/kirki-customizer.php:274
+#: inc/kirki-customizer.php:692
+msgid "Enable"
+msgstr ""
+
+#: inc/template-helper.php:94 inc/template-helper.php:123
+msgid "English"
+msgstr ""
+
+#: woocommerce/cart/cart-shipping.php:101
+msgid "Enter a different address"
+msgstr ""
+
+#: woocommerce/myaccount/form-reset-password.php:25
+msgid "Enter a new password below."
+msgstr ""
+
+#: woocommerce/cart/cart-shipping.php:80
+msgid "Enter your address to view shipping options."
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:35
+msgid "Enter your coupon code"
+msgstr ""
+
+#: inc/kirki-customizer.php:313 inc/kirki-customizer.php:363
+msgid "Facebook URL"
+msgstr ""
+
+#: inc/template-helper.php:225
+msgid "Fb."
+msgstr ""
+
+#. Filter: verb "to filter"
+#: woocommerce/content-widget-price-filter.php:32
+msgid "Filter"
+msgstr ""
+
+#: woocommerce/myaccount/form-edit-account.php:34
+msgid "First name"
+msgstr ""
+
+#: inc/kirki-customizer.php:287 template-parts/header/header-3.php:23
+#: template-parts/header/header-4.php:23 template-parts/header/header-2.php:23
+#: template-parts/header/header-1.php:23
+msgid "Follow Us"
+msgstr ""
+
+#: inc/kirki-customizer.php:285
+msgid "Follow Us Text"
+msgstr ""
+
+#. Name of the theme
+msgid "Foodix"
+msgstr ""
+
+#. Description of the theme
+msgid "Foodix - Fast Foods &amp; Restaurants Wordpress + RTL Theme"
+msgstr ""
+
+#: inc/add_plugin.php:35
+msgid "Foodix Core "
+msgstr ""
+
+#: inc/kirki-customizer.php:8
+msgid "Foodix Panel"
+msgstr ""
+
+#: inc/kirki-customizer.php:9
+msgid "Foodix Panel Description."
+msgstr ""
+
+#: inc/kirki-customizer.php:993
+msgid "Foodix theme color Settings."
+msgstr ""
+
+#: inc/tp-metabox.php:118 inc/kirki-customizer.php:677
+msgid "Footer"
+msgstr ""
+
+#: inc/common/foodix-widgets.php:42
+#, php-format
+msgid "Footer %1$s"
+msgstr ""
+
+#: inc/tp-metabox.php:138
+msgid "Footer 1"
+msgstr ""
+
+#: inc/kirki-customizer.php:777
+msgid "Footer BG Color"
+msgstr ""
+
+#: inc/common/foodix-widgets.php:44
+#, php-format
+msgid "Footer Column %1$s"
+msgstr ""
+
+#: inc/kirki-customizer.php:827
+msgid "Footer Copyright"
+msgstr ""
+
+#: inc/kirki-customizer.php:794
+msgid "Footer Copyright On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:688
+msgid "Footer Custom/Elementor On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:687
+msgid "Footer Custom/Elementor Switch"
+msgstr ""
+
+#: inc/kirki-customizer.php:754
+msgid "Footer Layout Control"
+msgstr ""
+
+#: inc/kirki-customizer.php:678
+msgid "Footer Settings."
+msgstr ""
+
+#: inc/kirki-customizer.php:810
+msgid "Footer Shape On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:731
+msgid "Footer Widget Number"
+msgstr ""
+
+#: inc/template-helper.php:125
+msgid "French"
+msgstr ""
+
+#. 1: Orders URL 2: Address URL 3: Account URL.
+#: woocommerce/myaccount/dashboard.php:45
+#, php-format
+msgid ""
+"From your account dashboard you can view your <a href=\"%1$s\">recent "
+"orders</a>, manage your <a href=\"%2$s\">billing address</a>, and <a "
+"href=\"%3$s\">edit your password and account details</a>."
+msgstr ""
+
+#. 1: Orders URL 2: Addresses URL 3: Account URL.
+#: woocommerce/myaccount/dashboard.php:48
+#, php-format
+msgid ""
+"From your account dashboard you can view your <a href=\"%1$s\">recent "
+"orders</a>, manage your <a href=\"%2$s\">shipping and billing addresses</a>, "
+"and <a href=\"%3$s\">edit your password and account details</a>."
+msgstr ""
+
+#: woocommerce/single-product/photoswipe.php:23
+msgid "Full screen image"
+msgstr ""
+
+#: inc/tp-metabox.php:173
+msgid "Gallery"
+msgstr ""
+
+#: inc/kirki-customizer.php:217 template-parts/header/header-3.php:20
+#: template-parts/header/header-4.php:20 template-parts/header/header-2.php:20
+#: template-parts/header/header-1.php:20
+msgid "Get A Quote"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:93
+msgid "Good"
+msgstr ""
+
+#. If there are characters in your language that are not supported
+#. by chosen font(s), translate this to 'off'. Do not translate into your own language.
+#: inc/common/foodix-scripts.php:66
+msgctxt "Google font: on or off"
+msgid "on"
+msgstr ""
+
+#: inc/kirki-customizer.php:1019
+msgid "Gradient Color 1"
+msgstr ""
+
+#: inc/kirki-customizer.php:1028
+msgid "Gradient Color 2"
+msgstr ""
+
+#: inc/kirki-customizer.php:500
+msgid "H1 Typography Control."
+msgstr ""
+
+#: inc/kirki-customizer.php:525
+msgid "H2 Typography Control."
+msgstr ""
+
+#: inc/kirki-customizer.php:550
+msgid "H3 Typography Control."
+msgstr ""
+
+#: inc/kirki-customizer.php:575
+msgid "H4 Typography Control."
+msgstr ""
+
+#: inc/kirki-customizer.php:600
+msgid "H5 Typography Control."
+msgstr ""
+
+#: inc/kirki-customizer.php:625
+msgid "H6 Typography Control."
+msgstr ""
+
+#: woocommerce/myaccount/my-orders.php:63 woocommerce/myaccount/orders.php:57
+msgctxt "hash before order number"
+msgid "#"
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:35
+msgid "Have a coupon?"
+msgstr ""
+
+#: inc/tp-metabox.php:66
+msgid "Header"
+msgstr ""
+
+#: inc/tp-metabox.php:86
+msgid "Header 1"
+msgstr ""
+
+#: inc/tp-metabox.php:87
+msgid "Header 2"
+msgstr ""
+
+#: inc/tp-metabox.php:88
+msgid "Header 3"
+msgstr ""
+
+#: inc/tp-metabox.php:89
+msgid "Header 4"
+msgstr ""
+
+#: inc/kirki-customizer.php:139
+msgid "Header Back to Top Switch"
+msgstr ""
+
+#: inc/kirki-customizer.php:140
+msgid "Header Back to Top switch On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:154
+msgid "Header Button On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:155
+msgid "Header Button switch On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:194
+msgid "Header Cart Icon On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:195
+msgid "Header Cart Icon switch On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:32
+msgid "Header Custom/Elementor On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:31
+msgid "Header Custom/Elementor Switch"
+msgstr ""
+
+#: inc/kirki-customizer.php:19
+msgid "Header Info"
+msgstr ""
+
+#: inc/tp-metabox.php:45 inc/kirki-customizer.php:389
+#: inc/kirki-customizer.php:400
+msgid "Header Logo"
+msgstr ""
+
+#: inc/kirki-customizer.php:390
+msgid "Header Logo Settings."
+msgstr ""
+
+#: inc/kirki-customizer.php:123
+msgid "Header Preloader Switch"
+msgstr ""
+
+#: inc/kirki-customizer.php:124
+msgid "Header Preloader switch On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:102
+msgid "Header Right Switch"
+msgstr ""
+
+#: inc/kirki-customizer.php:103
+msgid "Header Right switch On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:174
+msgid "Header Search Icon On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:175
+msgid "Header Search Icon switch On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:20
+msgid "Header Section Information."
+msgstr ""
+
+#: inc/kirki-customizer.php:258
+msgid "Header Side Info"
+msgstr ""
+
+#: inc/kirki-customizer.php:269
+msgid "Header Side Info Switch"
+msgstr ""
+
+#: inc/kirki-customizer.php:270
+msgid "Header Side Info switch On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:259
+msgid "Header Side Information."
+msgstr ""
+
+#: inc/kirki-customizer.php:409
+msgid "Header Side Logo"
+msgstr ""
+
+#: inc/kirki-customizer.php:410
+msgid "Header Side Logo Here"
+msgstr ""
+
+#. 1: user display name 2: logout url
+#: woocommerce/myaccount/dashboard.php:35
+#, php-format
+msgid "Hello %1$s (not %1$s? <a href=\"%2$s\">Log out</a>)"
+msgstr ""
+
+#: inc/template-helper.php:126
+msgid "Hindi"
+msgstr ""
+
+#: inc/class-navwalker.php:390
+msgid "Home"
+msgstr ""
+
+#. URI of the theme
+msgid "https://pixelfit.agency/wp/foodix"
+msgstr ""
+
+#. Author URI of the theme
+msgid "https://themeforest.net/user/pixelfit"
+msgstr ""
+
+#: woocommerce/checkout/form-login.php:47
+msgid ""
+"If you have shopped with us before, please enter your details below. If you "
+"are a new customer, please proceed to the Billing section."
+msgstr ""
+
+#: inc/template-functions.php:82
+msgid "Image Alt Text"
+msgstr ""
+
+#: inc/template-helper.php:237
+msgid "In."
+msgstr ""
+
+#: inc/kirki-customizer.php:343
+msgid "Instagram URL"
+msgstr ""
+
+#: inc/add_plugin.php:93
+msgid "Install Plugins"
+msgstr ""
+
+#: inc/add_plugin.php:92
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/add_plugin.php:94
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: template-parts/content-none.php:44
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: functions.php:237
+msgid "Keywords"
+msgstr ""
+
+#: inc/add_plugin.php:71
+msgid "Kirki Customizer Framework"
+msgstr ""
+
+#: woocommerce/myaccount/view-order.php:57
+msgid "l jS \\o\\f F Y, h:ia"
+msgstr ""
+
+#: woocommerce/myaccount/form-edit-account.php:38
+msgid "Last name"
+msgstr ""
+
+#. %s is product title
+#: woocommerce/single-product-reviews.php:77
+#, php-format
+msgid "Leave a Reply to %s"
+msgstr ""
+
+#: inc/kirki-customizer.php:333
+msgid "Linkedin URL"
+msgstr ""
+
+#: inc/template-helper.php:243
+msgid "Ln."
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:54
+msgid "Log in"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:32 woocommerce/global/form-login.php:51
+#: woocommerce/global/form-login.php:51
+msgid "Login"
+msgstr ""
+
+#: inc/template-helper.php:147 inc/template-helper.php:151
+#: inc/template-helper.php:167
+msgid "logo"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:57 woocommerce/global/form-login.php:54
+msgid "Lost your password?"
+msgstr ""
+
+#: woocommerce/myaccount/form-lost-password.php:26
+msgid ""
+"Lost your password? Please enter your username or email address. You will "
+"receive a link to create a new password via email."
+msgstr ""
+
+#: functions.php:48
+msgid "Main Menu"
+msgstr ""
+
+#: woocommerce/content-widget-price-filter.php:29
+#: woocommerce/content-widget-price-filter.php:30
+msgid "Max price"
+msgstr ""
+
+#: woocommerce/content-widget-price-filter.php:27
+#: woocommerce/content-widget-price-filter.php:28
+msgid "Min price"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:38
+msgid "My account"
+msgstr ""
+
+#: template-parts/header/mini-cart-sidebar.php:5
+msgid "My cart"
+msgstr ""
+
+#: woocommerce/single-product/meta.php:32
+msgid "N/A"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:108
+msgid "Name"
+msgstr ""
+
+#: comments.php:45
+msgid "Name*"
+msgstr ""
+
+#: woocommerce/myaccount/form-reset-password.php:28
+msgid "New password"
+msgstr ""
+
+#: woocommerce/myaccount/form-edit-account.php:71
+msgid "New password (leave blank to leave unchanged)"
+msgstr ""
+
+#: woocommerce/myaccount/form-add-payment-method.php:60
+msgid ""
+"New payment methods can only be added during checkout. Please contact us if "
+"you require assistance."
+msgstr ""
+
+#: comments.php:31 woocommerce/myaccount/orders.php:114
+msgid "Next"
+msgstr ""
+
+#: woocommerce/single-product/photoswipe.php:50
+msgid "Next (arrow right)"
+msgstr ""
+
+#: single.php:51
+msgid "Next Post"
+msgstr ""
+
+#: inc/add_plugin.php:145
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: woocommerce/myaccount/downloads.php:42
+msgid "No downloads available yet."
+msgstr ""
+
+#: woocommerce/myaccount/orders.php:121
+msgid "No order has been made yet."
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:109
+msgid "No products in the cart."
+msgstr ""
+
+#: woocommerce/loop/no-products-found.php:22
+msgid "No products were found matching your selection."
+msgstr ""
+
+#: woocommerce/myaccount/payment-methods.php:70
+msgid "No saved methods found."
+msgstr ""
+
+#. $s shipping destination.
+#: woocommerce/cart/cart-shipping.php:97
+#, php-format
+msgid "No shipping options were found for %s."
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:95
+msgid "Not that bad"
+msgstr ""
+
+#: template-parts/content-none.php:15
+msgid "Nothing Found"
+msgstr ""
+
+#: inc/add_plugin.php:56
+msgid "One Click Demo Import"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:158
+msgid ""
+"Only logged in customers who have purchased this product may leave a review."
+msgstr ""
+
+#: woocommerce/myaccount/my-orders.php:14
+msgid "Order"
+msgstr ""
+
+#. 1: order number 2: order date 3: order status
+#: woocommerce/myaccount/view-order.php:38
+#, php-format
+msgid "Order #%1$s was placed on %2$s and is currently %3$s."
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:49
+#: woocommerce/checkout/order-receipt.php:25
+msgid "Order number:"
+msgstr ""
+
+#: woocommerce/myaccount/view-order.php:51
+msgid "Order updates"
+msgstr ""
+
+#: template-parts/content-page.php:9
+msgid "Page"
+msgstr ""
+
+#: inc/common/foodix-breadcrumb.php:45
+msgid "Page not Found"
+msgstr ""
+
+#. Name of the template
+#: page-sidebar.php:3
+msgid "Page Sidebar"
+msgstr ""
+
+#: template-parts/content.php:30 template-parts/content-image.php:30
+#: template-parts/content-search.php:30 template-parts/content-page.php:5
+#: template-parts/content-gallery.php:39 template-parts/content-video.php:38
+#: template-parts/content-audio.php:33
+msgid "Pages:"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:43
+#: woocommerce/myaccount/form-login.php:92 woocommerce/global/form-login.php:38
+msgid "Password"
+msgstr ""
+
+#: woocommerce/myaccount/form-edit-account.php:64
+msgid "Password change"
+msgstr ""
+
+#: woocommerce/myaccount/lost-password-confirmation.php:20
+msgid "Password reset email has been sent."
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:36
+msgid "Pay"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:72
+#: woocommerce/checkout/order-receipt.php:38
+msgid "Payment method:"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:92
+msgid "Perfect"
+msgstr ""
+
+#: comments.php:98
+msgid "Pingback:"
+msgstr ""
+
+#: inc/kirki-customizer.php:372
+msgid "Pinterest URL"
+msgstr ""
+
+#. Author of the theme
+msgid "Pixelfit"
+msgstr ""
+
+#: inc/tp-metabox.php:204
+msgid "Pixelfit Audio Post"
+msgstr ""
+
+#: inc/tp-metabox.php:167
+msgid "Pixelfit Gallery Post"
+msgstr ""
+
+#: inc/tp-metabox.php:12
+msgid "Pixelfit Page Info"
+msgstr ""
+
+#: inc/tp-metabox.php:185
+msgid "Pixelfit Video Post"
+msgstr ""
+
+#: inc/tp-metabox.php:215
+msgid "Place your audio url.."
+msgstr ""
+
+#: inc/tp-metabox.php:196
+msgid "Place your video url."
+msgstr ""
+
+#: inc/add_plugin.php:150
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: woocommerce/checkout/payment.php:34
+msgid "Please fill in your details above to see available payment methods."
+msgstr ""
+
+#: inc/add_plugin.php:143
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/add_plugin.php:146
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: woocommerce/cart/shipping-calculator.php:86
+msgid "Postcode / ZIP:"
+msgstr ""
+
+#: single.php:40
+msgid "Prev Post"
+msgstr ""
+
+#: comments.php:30 woocommerce/myaccount/orders.php:110
+msgid "Previous"
+msgstr ""
+
+#: woocommerce/single-product/photoswipe.php:49
+msgid "Previous (arrow left)"
+msgstr ""
+
+#: woocommerce/cart/cart.php:38 woocommerce/cart/cart.php:132
+msgid "Price"
+msgstr ""
+
+#: woocommerce/content-widget-price-filter.php:34
+msgid "Price:"
+msgstr ""
+
+#: woocommerce/cart/proceed-to-checkout-button.php:26
+msgid "Proceed to checkout"
+msgstr ""
+
+#: woocommerce/cart/cart.php:37 woocommerce/cart/cart.php:107
+#: woocommerce/checkout/review-order.php:23
+msgid "Product"
+msgstr ""
+
+#: woocommerce/single-product/product-attributes.php:26
+msgid "Product Details"
+msgstr ""
+
+#: woocommerce/loop/pagination.php:31
+msgid "Product Pagination"
+msgstr ""
+
+#: woocommerce/global/quantity-input.php:45
+msgid "Product quantity"
+msgstr ""
+
+#: inc/add_plugin.php:41
+msgid "Pure Metafields"
+msgstr ""
+
+#: woocommerce/cart/cart.php:39 woocommerce/cart/cart.php:138
+#: woocommerce/global/quantity-input.php:24
+msgid "Quantity"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:91
+msgid "Rate&hellip;"
+msgstr ""
+
+#: woocommerce/myaccount/form-reset-password.php:32
+msgid "Re-enter new password"
+msgstr ""
+
+#. 1: link to WP admin new post page.
+#: template-parts/content-none.php:25
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: woocommerce/myaccount/my-orders.php:37
+msgid "Recent orders"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:69
+#: woocommerce/myaccount/form-login.php:106
+#: woocommerce/myaccount/form-login.php:106
+msgid "Register"
+msgstr ""
+
+#: woocommerce/single-product/related.php:27
+msgid "Related products"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:51 woocommerce/global/form-login.php:47
+msgid "Remember me"
+msgstr ""
+
+#. %s is the product name
+#: woocommerce/cart/cart.php:73 woocommerce/cart/mini-cart.php:72
+#, php-format
+msgid "Remove %s from cart"
+msgstr ""
+
+#: woocommerce/cart/cart.php:35
+msgid "Remove item"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:39
+#: woocommerce/myaccount/form-login.php:43
+#: woocommerce/myaccount/form-login.php:78
+#: woocommerce/myaccount/form-login.php:85
+#: woocommerce/myaccount/form-login.php:92
+#: woocommerce/myaccount/form-lost-password.php:29
+#: woocommerce/myaccount/form-reset-password.php:28
+#: woocommerce/myaccount/form-reset-password.php:32
+#: woocommerce/global/form-login.php:34 woocommerce/global/form-login.php:38
+msgid "Required"
+msgstr ""
+
+#: woocommerce/checkout/terms.php:31
+msgid "required"
+msgstr ""
+
+#: woocommerce/myaccount/form-lost-password.php:39
+msgid "Reset password"
+msgstr ""
+
+#: woocommerce/checkout/cart-errors.php:25
+msgid "Return to cart"
+msgstr ""
+
+#: inc/add_plugin.php:142
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: woocommerce/cart/cart-empty.php:36
+msgid "Return to shop"
+msgstr ""
+
+#: woocommerce/checkout/form-login.php:31
+msgid "Returning customer?"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:37
+msgid "Reviews"
+msgstr ""
+
+#: woocommerce/single-product/sale-flash.php:27
+#: woocommerce/loop/sale-flash.php:27
+msgid "Sale!"
+msgstr ""
+
+#: woocommerce/myaccount/form-reset-password.php:45
+msgid "Save"
+msgstr ""
+
+#: woocommerce/myaccount/form-edit-address.php:46
+msgid "Save address"
+msgstr ""
+
+#: woocommerce/myaccount/form-edit-account.php:92
+msgid "Save changes"
+msgstr ""
+
+#: comments.php:77
+msgid ""
+"Save my name, email, and website in this browser for the next time I comment."
+msgstr ""
+
+#: woocommerce/product-searchform.php:24
+msgid "Search for:"
+msgstr ""
+
+#: inc/woocommerce/px-woocommerce.php:604
+msgid "Search Product"
+msgstr ""
+
+#: woocommerce/product-searchform.php:25
+msgid "Search products&hellip;"
+msgstr ""
+
+#: inc/common/foodix-breadcrumb.php:42
+msgid "Search Results for : "
+msgstr ""
+
+#: search.php:25
+msgid "Search Results For:"
+msgstr ""
+
+#: template-parts/header/header-3.php:141
+#: template-parts/header/header-4.php:140
+#: template-parts/header/header-2.php:140
+#: template-parts/header/header-1.php:148
+msgid "Search..."
+msgstr ""
+
+#: woocommerce/cart/shipping-calculator.php:32
+msgid "Select a country / region&hellip;"
+msgstr ""
+
+#: inc/tp-metabox.php:140
+msgid "Select a footer"
+msgstr ""
+
+#: inc/tp-metabox.php:91
+msgid "Select a header"
+msgstr ""
+
+#: inc/tp-metabox.php:106 inc/tp-metabox.php:154
+msgid "Select a template"
+msgstr ""
+
+#: woocommerce/cart/shipping-calculator.php:58
+msgid "Select an option&hellip;"
+msgstr ""
+
+#: inc/tp-metabox.php:151
+msgid "Select Footer Elementor Template"
+msgstr ""
+
+#: inc/tp-metabox.php:134
+msgid "Select Footer Style"
+msgstr ""
+
+#: inc/tp-metabox.php:103
+msgid "Select Header Elementor Template"
+msgstr ""
+
+#: inc/tp-metabox.php:82
+msgid "Select Header Style"
+msgstr ""
+
+#: inc/woocommerce/px-woocommerce.php:477
+msgid "Select Options"
+msgstr ""
+
+#: woocommerce/single-product/photoswipe.php:36
+msgid "Share"
+msgstr ""
+
+#: template-parts/content.php:47 template-parts/content-image.php:47
+#: template-parts/content-search.php:47 template-parts/content-gallery.php:56
+#: template-parts/content-video.php:55 template-parts/content-audio.php:50
+#: inc/template-helper.php:609
+msgid "Share:"
+msgstr ""
+
+#: woocommerce/checkout/form-shipping.php:26
+msgid "Ship to a different address?"
+msgstr ""
+
+#: woocommerce/cart/cart-totals.php:52 woocommerce/cart/cart-totals.php:53
+msgid "Shipping"
+msgstr ""
+
+#: woocommerce/myaccount/my-address.php:27
+#: woocommerce/myaccount/form-edit-address.php:20
+msgid "Shipping address"
+msgstr ""
+
+#: woocommerce/cart/cart-shipping.php:78
+msgid "Shipping costs are calculated during checkout."
+msgstr ""
+
+#: woocommerce/cart/cart-shipping.php:53
+msgid "Shipping options will be updated during checkout."
+msgstr ""
+
+#. $s shipping destination.
+#: woocommerce/cart/cart-shipping.php:50
+#, php-format
+msgid "Shipping to %s."
+msgstr ""
+
+#: inc/common/foodix-breadcrumb.php:36
+msgid "Shop"
+msgstr ""
+
+#: woocommerce/loop/orderby.php:35
+msgid "Shop order"
+msgstr ""
+
+#: inc/tp-metabox.php:25
+msgid "Show Breadcrumb Image?"
+msgstr ""
+
+#: inc/tp-metabox.php:18
+msgid "Show Breadcrumb?"
+msgstr ""
+
+#. 1: total results 2: sorted by
+#: woocommerce/loop/result-count.php:32
+#, php-format
+msgid "Showing all %1$d result"
+msgid_plural "Showing all %1$d results"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/loop/result-count.php:28
+msgid "Showing the single result"
+msgstr ""
+
+#. $1 and $2 opening and closing emphasis tags respectively
+#: woocommerce/checkout/payment.php:44
+#, php-format
+msgid ""
+"Since your browser does not support JavaScript, or it is disabled, please "
+"ensure you click the %1$sUpdate Totals%2$s button before placing your order. "
+"You may be charged more than the amount stated above if you fail to do so."
+msgstr ""
+
+#: inc/kirki-customizer.php:928
+msgid "Single Blog Social Share"
+msgstr ""
+
+#: woocommerce/single-product/meta.php:32
+msgid "SKU:  "
+msgstr ""
+
+#: inc/kirki-customizer.php:302
+msgid "Social Area"
+msgstr ""
+
+#: inc/kirki-customizer.php:303
+msgid "Social URL."
+msgstr ""
+
+#: inc/add_plugin.php:96
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: template-parts/content-none.php:38
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: woocommerce/checkout/payment.php:34
+msgid ""
+"Sorry, it seems that there are no available payment methods. Please contact "
+"us if you require assistance or wish to make alternate arrangements."
+msgstr ""
+
+#: woocommerce/single-product/add-to-cart/variation.php:22
+msgid ""
+"Sorry, this product is unavailable. Please choose a different combination."
+msgstr ""
+
+#: woocommerce/loop/orderby.php:27
+msgid "Sort by"
+msgstr ""
+
+#: woocommerce/cart/shipping-calculator.php:56
+#: woocommerce/cart/shipping-calculator.php:69
+msgid "State / County"
+msgstr ""
+
+#: woocommerce/myaccount/my-orders.php:16
+msgid "Status"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:81
+msgid "Submit"
+msgstr ""
+
+#: woocommerce/product-searchform.php:26
+msgctxt "submit button"
+msgid "Search"
+msgstr ""
+
+#: comments.php:70
+msgid "Submit Comment"
+msgstr ""
+
+#: woocommerce/cart/cart.php:40 woocommerce/cart/cart.php:164
+#: woocommerce/cart/cart-totals.php:30 woocommerce/cart/cart-totals.php:31
+#: woocommerce/checkout/review-order.php:24
+#: woocommerce/checkout/review-order.php:56
+msgid "Subtotal"
+msgstr ""
+
+#: inc/template-functions.php:45
+msgid "Tag:"
+msgstr ""
+
+#: woocommerce/single-product/meta.php:38
+msgid "Tag:  "
+msgid_plural "Tags:  "
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/myaccount/my-address.php:46
+msgid "The following addresses will be used on the checkout page by default."
+msgstr ""
+
+#: inc/add_plugin.php:107
+#, php-format
+msgid ""
+"The following plugin needs to be updated to its latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgid_plural ""
+"The following plugins need to be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/add_plugin.php:144
+msgid "The following plugin was activated successfully:"
+msgstr ""
+
+#: inc/add_plugin.php:122
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/add_plugin.php:117
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/kirki-customizer.php:649
+msgid "The full set of options."
+msgstr ""
+
+#: inc/kirki-customizer.php:992
+msgid "Theme Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:1001
+msgid "Theme Color 1"
+msgstr ""
+
+#: inc/kirki-customizer.php:1010
+msgid "Theme Color 2"
+msgstr ""
+
+#: inc/kirki-customizer.php:401
+msgid "Theme Default/Primary Logo Here"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:64
+msgid "There are no reviews yet."
+msgstr ""
+
+#: woocommerce/cart/cart-shipping.php:83
+msgid ""
+"There are no shipping options available. Please ensure that your address has "
+"been entered correctly, or contact us if you need any help."
+msgstr ""
+
+#: inc/add_plugin.php:149
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: woocommerce/checkout/cart-errors.php:21
+msgid ""
+"There are some issues with the items in your cart. Please go back to the "
+"cart page and resolve these issues before checking out."
+msgstr ""
+
+#: inc/add_plugin.php:112
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/kirki-customizer.php:1038
+msgid "this is theme body text color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:1002
+msgid "this is theme color 1 control."
+msgstr ""
+
+#: inc/kirki-customizer.php:1011
+msgid "this is theme color 2 control."
+msgstr ""
+
+#: inc/kirki-customizer.php:1020
+msgid "this is theme gradient 1 color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:1029
+msgid "this is theme gradient 2 color control."
+msgstr ""
+
+#: woocommerce/single-product/add-to-cart/variable.php:32
+msgid "This product is currently out of stock and unavailable."
+msgstr ""
+
+#: inc/add_plugin.php:102
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/add_plugin.php:97
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/myaccount/form-edit-account.php:45
+msgid ""
+"This will be how your name will be displayed in the account section and in "
+"reviews"
+msgstr ""
+
+#: woocommerce/cart/cart.php:36
+msgid "Thumbnail image"
+msgstr ""
+
+#. 1: opening login link 2: closing login link
+#: woocommerce/checkout/form-verify-email.php:36
+#, php-format
+msgid ""
+"To view this page, you must either %1$slogin%2$s or verify the email address "
+"associated with the order."
+msgstr ""
+
+#: woocommerce/single-product/photoswipe.php:35
+msgid "Toggle fullscreen"
+msgstr ""
+
+#: woocommerce/myaccount/my-orders.php:17 woocommerce/cart/cart-totals.php:98
+#: woocommerce/cart/cart-totals.php:99
+#: woocommerce/checkout/review-order.php:103
+msgid "Total"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:66
+#: woocommerce/checkout/order-receipt.php:33
+msgid "Total:"
+msgstr ""
+
+#: inc/template-helper.php:231
+msgid "Tw."
+msgstr ""
+
+#: inc/kirki-customizer.php:323
+msgid "Twitter URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:465
+msgid "Typography"
+msgstr ""
+
+#: inc/kirki-customizer.php:475
+msgid "Typography Body Text"
+msgstr ""
+
+#: inc/kirki-customizer.php:648
+msgid "Typography Control"
+msgstr ""
+
+#: inc/kirki-customizer.php:499
+msgid "Typography Heading 1 Font"
+msgstr ""
+
+#: inc/kirki-customizer.php:524
+msgid "Typography Heading 2 Font"
+msgstr ""
+
+#: inc/kirki-customizer.php:549
+msgid "Typography Heading 3 Font"
+msgstr ""
+
+#: inc/kirki-customizer.php:574
+msgid "Typography Heading 4 Font"
+msgstr ""
+
+#: inc/kirki-customizer.php:599
+msgid "Typography Heading 5 Font"
+msgstr ""
+
+#: inc/kirki-customizer.php:624
+msgid "Typography Heading 6 Font"
+msgstr ""
+
+#: inc/kirki-customizer.php:466
+msgid "Typography Settings."
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:33
+msgid ""
+"Unfortunately your order cannot be processed as the originating "
+"bank/merchant has declined your transaction. Please attempt your purchase "
+"again."
+msgstr ""
+
+#: woocommerce/cart/shipping-calculator.php:91
+msgid "Update"
+msgstr ""
+
+#: woocommerce/cart/cart.php:189
+msgid "Update cart"
+msgstr ""
+
+#: woocommerce/checkout/payment.php:46
+msgid "Update totals"
+msgstr ""
+
+#: inc/add_plugin.php:95
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:78
+msgid "Username"
+msgstr ""
+
+#: woocommerce/myaccount/form-lost-password.php:29
+#: woocommerce/global/form-login.php:34
+msgid "Username or email"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:39
+msgid "Username or email address"
+msgstr ""
+
+#: woocommerce/single-product/review-meta.php:37
+msgid "verified owner"
+msgstr ""
+
+#: woocommerce/checkout/form-verify-email.php:50
+msgid "Verify"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:96
+msgid "Very poor"
+msgstr ""
+
+#: inc/tp-metabox.php:191
+msgid "Video"
+msgstr ""
+
+#. %s: the order number, usually accompanied by a leading #
+#: woocommerce/myaccount/orders.php:56
+#, php-format
+msgid "View order number %s"
+msgstr ""
+
+#: inc/woocommerce/px-woocommerce.php:481
+msgid "View Products"
+msgstr ""
+
+#: woocommerce/checkout/form-verify-email.php:29
+msgid ""
+"We were unable to verify the email address you provided. Please try again."
+msgstr ""
+
+#: comments.php:54
+msgid "Website"
+msgstr ""
+
+#. 1: first result 2: last result 3: total results 4: sorted by
+#: woocommerce/loop/result-count.php:38
+#, php-format
+msgctxt "with first and last result"
+msgid "Showing %1$d&ndash;%2$d of %3$d result"
+msgid_plural "Showing %1$d&ndash;%2$d of %3$d results"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/add_plugin.php:61
+msgid "WooCommerce"
+msgstr ""
+
+#: inc/add_plugin.php:46
+msgid "WP Classic Editor"
+msgstr ""
+
+#: inc/add_plugin.php:66
+msgid "WPC Smart Wishlist"
+msgstr ""
+
+#: inc/kirki-customizer.php:448
+msgid "You can change breadcrumb bg color from here."
+msgstr ""
+
+#: inc/kirki-customizer.php:778
+msgid "You can change footer bg color from here."
+msgstr ""
+
+#: woocommerce/myaccount/my-address.php:75
+msgid "You have not set up this type of address yet."
+msgstr ""
+
+#: woocommerce/single-product/up-sells.php:26
+msgid "You may also like&hellip;"
+msgstr ""
+
+#: woocommerce/cart/cross-sells.php:24
+msgid "You may be interested in&hellip;"
+msgstr ""
+
+#. %s opening and closing link tags respectively
+#: woocommerce/single-product-reviews.php:146
+#, php-format
+msgid "You must be %1$slogged in%2$s to post a review."
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:26
+msgid "You must be logged in to checkout."
+msgstr ""
+
+#: comments.php:64
+msgid "Your Comment Here..."
+msgstr ""
+
+#: comments.php:116
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:54
+msgid "Your order"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:90
+msgid "Your rating"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:150
+msgid "Your review"
+msgstr ""
+
+#: woocommerce/single-product/review-meta.php:27
+msgid "Your review is awaiting approval"
+msgstr ""
+
+#: inc/kirki-customizer.php:353
+msgid "Youtube URL"
+msgstr ""
+
+#: inc/template-helper.php:249
+msgid "Yt."
+msgstr ""
+
+#: woocommerce/single-product/photoswipe.php:34
+msgid "Zoom in/out"
+msgstr ""
+
+#: inc/template-helper.php:359
+msgid "© 2025 All rights reserved by Pixelfit"
+msgstr ""
+
+#: inc/kirki-customizer.php:829
+msgid "© 2025 All rights reserved design by Pixelfit"
+msgstr ""
